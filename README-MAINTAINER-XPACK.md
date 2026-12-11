@@ -51,7 +51,7 @@ In the `xpack-3rd-party/raspberrypi-pico-sdk-xpack` Git repo:
 - switch to the `xpack-development` branch
 - if necessary, rebase `xpack-development` on top of the `xpack` branch
 
-No need to add a tag here, it'll be added when the release is created.
+There is no need to add a tag here; it will be added when the release is created.
 
 ### Increase the version
 
