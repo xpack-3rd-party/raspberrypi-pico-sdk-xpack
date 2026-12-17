@@ -6,8 +6,26 @@ Please check
 [GitHub](https://github.com/xpack-3rd-party/raspberrypi-pico-sdk-xpack/issues/)
 and close existing issues and pull requests.
 
+## 2026-12-17
+
+- 3151318f update the maintainer notes and add update-changelog
+- d20bf706 move the maintainer notes to maintenance/docs
+- 62c120d3 add package-lock.json
+
+## 2026-12-16
+
+- c73fd66d prepare the next release
+- 5aa2e3aa CLAUDE.md: advise against reviews
+
+## 2026-12-11
+
+- 6c6cfb55 README-MAINTAINER-XPACK.md: remove a contraction
+- b4e30ccf package.json: update the scripts and actions
+
 ## 2026-11-07
 
+- 8a63e652 2.3.0-6
+- 538f6a81 prepare v2.3.0-6
 * v2.3.0-6
 * 06142643 empty CLAUDE.md
 * 58584592 README update
