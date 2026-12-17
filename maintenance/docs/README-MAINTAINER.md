@@ -1,5 +1,4 @@
 [![license](https://img.shields.io/github/license/xpack-3rd-party/raspberrypi-pico-sdk-xpack)](https://github.com/xpack-3rd-party/raspberrypi-pico-sdk-xpack/blob/xpack/LICENSE)
-[![CI on Push](https://github.com/xpack-3rd-party/raspberrypi-pico-sdk-xpack/actions/workflows/CI.yml/badge.svg)](https://github.com/xpack-3rd-party/raspberrypi-pico-sdk-xpack/actions/workflows/CI.yml)
 [![GitHub issues](https://img.shields.io/github/issues/xpack-3rd-party/raspberrypi-pico-sdk-xpack.svg)](https://github.com/xpack-3rd-party/raspberrypi-pico-sdk-xpack/issues/)
 [![GitHub pulls](https://img.shields.io/github/issues-pr/xpack-3rd-party/raspberrypi-pico-sdk-xpack.svg)](https://github.com/xpack-3rd-party/raspberrypi-pico-sdk-xpack/pulls)
 
@@ -59,7 +58,7 @@ Determine the upstream version (like `2.3.0`)
 
 - <https://github.com/raspberrypi/pico-sdk>
 
-Update the`package.json` file; add an extra digit in the
+Update the `package.json` file; add an extra digit in the
 pre-release field, and initially also add `.pre`,
 for example `2.3.0-7.pre`.
 
@@ -81,9 +80,11 @@ related to the new version:
 
 ### Update `CHANGELOG-XPACK.md`
 
-- open the `CHANGELOG-XPACK.md` file
-- check if all previous fixed issues are in
-- add a new entry like _* v2.3.0-7_
+- run `npm run update-changelog`, which adds to `CHANGELOG-XPACK.md`
+  the commits more recent than the latest one already listed, as
+  `- <hash> <subject>` items, under a `## <date>` heading
+- open the `CHANGELOG-XPACK.md` file, and check if all previous fixed
+  issues are in; edit the items if needed
 - commit with a message like _prepare v2.3.0-7_
 
 ### Push changes
@@ -94,13 +95,14 @@ related to the new version:
 
 - select the `xpack-development` branch
 - commit all changes
-- `npm pack` and check the content of the archive, which should list
-  only `package.json`, `README.md`, `LICENSE`, `CHANGELOG-XPACK.md`,
-  the `doxygen-awesome-*.js` and `doxygen-custom/*` files;
-  possibly adjust `.npmignore`
+- run `npm run npm-pack` and check the listed content, which should
+  include only `package.json`, `README.md`, `LICENSE.TXT`,
+  `CHANGELOG-XPACK.md`, the upstream build files, and the `cmake/`,
+  `external/`, `src/`, and `tools/` folders; if other files are listed,
+  adjust `.npmignore`
 - `npm version 2.3.0-7`
-- push the `xpack-development` branch to GitHub
-- the `postversion` npm script should also update tags via `git push origin --tags`
+- the `postversion` npm script should push the branches and the tags
+  to GitHub
 
 ### Publish
 

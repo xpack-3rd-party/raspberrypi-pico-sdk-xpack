@@ -33,3 +33,6 @@ bazel/
 bazel/
 docs/
 test/
+
+# The maintenance files.
+maintenance/

@@ -5,9 +5,10 @@
   "main": "",
   "scripts": {
     "npm-install": "npm install",
-    "npm-pack": "npm pack",
+    "npm-pack": "npm pack --dry-run",
     "npm-link": "npm link",
     "git-log": "git log --pretty='%cd * %h %s' --date=short",
+    "update-changelog": "node maintenance/scripts/update-changelog.mjs CHANGELOG-XPACK.md",
     "postversion": "git push origin --all && git push origin --tags"
   },
   "repository": {
