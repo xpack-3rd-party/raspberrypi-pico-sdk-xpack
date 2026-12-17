@@ -27,4 +27,5 @@ Third-party, never reviewed:
 
 Added by the xPack:
 
-- `package.json`, `README-MAINTAINER-XPACK.md`, and `CHANGELOG-XPACK.md`
+- `package.json`, `maintenance/docs/README-MAINTAINER.md`, and
+  `CHANGELOG-XPACK.md`

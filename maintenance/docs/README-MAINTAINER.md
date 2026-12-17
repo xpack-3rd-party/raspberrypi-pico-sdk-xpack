@@ -71,12 +71,12 @@ Check GitHub issues and pull requests:
 
 and fix them; assign them to a milestone (like `2.3.0-7`).
 
-### Update `README-MAINTAINER-XPACK.md`
+### Update `README-MAINTAINER.md`
 
 Update the following files to reflect the changes
 related to the new version:
 
-- `README-MAINTAINER-XPACK.md`
+- `README-MAINTAINER.md`
 - `README.md`
 
 ### Update `CHANGELOG-XPACK.md`
